@@ -24,9 +24,9 @@ No shared files in `src/` were modified, so nothing in Mira's, Menna's or Zeina'
 | File | Why it exists |
 |---|---|
 | `notebooks/08_rq3.ipynb` | My RQ3 notebook. D1 is its first section; D4–D6 will be added below it later. |
-| `results/d1_attack_cat_distribution.csv` | Per-category counts, percentages and imbalance ratios for train and test. Used in the RQ3 report section and slides. |
-| `results/d1_binary_distribution.csv` | Normal vs. Attack counts and percentages for train and test. |
-| `docs/d1_findings.md` | This explanation. |
+| `results/attack_cat_distribution.csv` | Per-category counts, percentages and imbalance ratios for train and test. Used in the RQ3 report section and slides. |
+| `results/binary_distribution.csv` | Normal vs. Attack counts and percentages for train and test. |
+| `docs/D1_class_imbalance_explained.md` | This explanation. |
 
 The notebook uses the team's shared loaders (`load_train()`, `load_test()` from `src/data.py`), so it reads exactly the same files as everyone else.
 
