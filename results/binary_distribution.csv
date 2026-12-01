@@ -1,0 +1,3 @@
+label,class_name,train_count,train_pct,test_count,test_pct
+0,Normal,56000,31.94,37000,44.94
+1,Attack,119341,68.06,45332,55.06

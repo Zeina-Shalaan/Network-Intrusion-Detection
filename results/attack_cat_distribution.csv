@@ -1,0 +1,11 @@
+attack_cat,train_count,train_pct,train_imbalance_ratio,test_count,test_pct,test_imbalance_ratio
+Normal,56000,31.94,1.0,37000,44.94,1.0
+Generic,40000,22.81,1.4,18871,22.92,2.0
+Exploits,33393,19.04,1.7,11132,13.52,3.3
+Fuzzers,18184,10.37,3.1,6062,7.36,6.1
+DoS,12264,6.99,4.6,4089,4.97,9.0
+Reconnaissance,10491,5.98,5.3,3496,4.25,10.6
+Analysis,2000,1.14,28.0,677,0.82,54.7
+Backdoor,1746,1.0,32.1,583,0.71,63.5
+Shellcode,1133,0.65,49.4,378,0.46,97.9
+Worms,130,0.07,430.8,44,0.05,840.9
