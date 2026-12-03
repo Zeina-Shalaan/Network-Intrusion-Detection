@@ -91,7 +91,7 @@ def cv_evaluate(name, pipeline, X, y):
     # Fits a fresh copy of the pipeline on each fold (so preprocessing is learned
     # only from that fold's training part) and scores it on the held-out part.
     # n_jobs=-1 runs the folds in parallel on all CPU cores.
-    res = cross_validate(pipeline, X, y, cv=cv, scoring=scoring, n_jobs=-1)
+    res = cross_validate(pipeline, X, y, cv=cv, scoring=scoring, n_jobs=1)
 
     # Summarise the 5 fold scores: the mean is the estimate, the std shows how stable it is.
     row = {"model": name, "split": "cv"}
